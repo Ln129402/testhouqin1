@@ -1,0 +1,20 @@
+{
+  "routerMap": [
+    {
+      "name": "Layout",
+      "pageSourceFile": "src/main/ets/pages/Layout.ets",
+      "buildFunction": "LayoutBuilder",
+      "data": {
+        "description" : "this is Layout"
+      }
+    },
+    {
+      "name": "EquipmentArchives",
+      "pageSourceFile": "src/main/ets/pages/EquipmentArchives.ets",
+      "buildFunction": "EquipmentArchivesBuilder",
+      "data": {
+        "description": "this is Equipment Archives"
+      }
+    }
+  ]
+}
